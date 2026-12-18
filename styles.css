@@ -16,6 +16,7 @@ legend {
 	background:  white;
 	margin-bottom: 20px;
 	border-radius: 12px;
+	border: 1px groove lightgray;
 }
 .testimonial p.author {
     text-align: right;
